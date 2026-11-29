@@ -4,9 +4,9 @@ import Home from '../../../components/Home/Home';
 import type { RuntimeConfig } from '../../../config/runtimeConfig';
 
 describe('<Home />', () => {
-  test('renders without exploding', () => {
+  test('renders no buttons when no social env vars are set', () => {
     const { container } = render(<Home config={{} as RuntimeConfig} />);
-    expect(container).toBeTruthy();
+    expect(container.querySelectorAll('a.button')).toHaveLength(0);
   });
 
   test('renders a Ko-fi button for KO_FI', () => {

@@ -2,7 +2,7 @@
  * @jest-environment jsdom
  */
 
-import RootLayout, { generateMetadata } from '../../app/layout';
+import { generateMetadata } from '../../app/layout';
 
 // Mock getRuntimeConfig and getTheme so we can inject values
 jest.mock('../../src/config/runtimeConfig', () => {
@@ -27,24 +27,9 @@ describe('RootLayout', () => {
   // internally before rendering. Direct RTL rendering is not possible with
   // the Jest renderer. We validate the layout structure through the
   // Next.js build output and e2e tests.
-  //
-  // The component returns:
-  //   <html lang={cfg.LANG || 'en'} className={getTheme(cfg)}>
-  //     <head>...</head>
-  //     <body>{children}</body>
-  //   </html>
-  //
-  // With stylesheet order: fonts.css, normalize.css, {theme}.css,
-  // [os.css if THEME_OS], littlelink.css, brands.css
-  test('layout file exports RootLayout component', () => {
-    expect(RootLayout).toBeDefined();
-  });
-
-  test('layout file exports generateMetadata', () => {
-    expect(generateMetadata).toBeDefined();
-  });
-
-  test('layout file exports dynamic = force-dynamic', () => {
+  test('layout module exports dynamic = force-dynamic', () => {
+    // The page reads runtime env on every request, so its output must never
+    // be statically cached.
     // eslint-disable-next-line @typescript-eslint/no-require-imports
     const layoutModule = require('../../app/layout');
     expect(layoutModule.dynamic).toBe('force-dynamic');
