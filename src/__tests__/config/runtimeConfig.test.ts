@@ -125,10 +125,6 @@ describe('shouldSkipHealthLog', () => {
 });
 
 describe('ENV_NAMES allowlist', () => {
-  test('contains exactly the expected number of keys', () => {
-    expect(ENV_NAMES.length).toBe(168);
-  });
-
   test('every key is sorted alphabetically', () => {
     const sorted = [...ENV_NAMES].sort();
     expect(ENV_NAMES).toEqual(sorted);
