@@ -64,37 +64,51 @@ test.describe('Full featured compose example', () => {
   test.use({ storageState: undefined });
 
   test('page has correct title from META_TITLE', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await page.goto('/', { waitUntil: 'load' });
     await expect(page).toHaveTitle(ENV.META_TITLE!);
   });
 
   test('renderer does not leak "undefined" text anywhere', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await page.goto('/', { waitUntil: 'load' });
     const body = await page.locator('body').innerText();
     expect(body).not.toContain('undefined');
   });
 
   test('shows NAME as h1', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await page.goto('/', { waitUntil: 'load' });
     const h1 = page.locator('h1');
     await expect(h1).toHaveText(ENV.NAME!);
   });
 
   test('shows BIO as paragraph', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await page.goto('/', { waitUntil: 'load' });
     await expect(page.getByText(ENV.BIO!.substring(0, 30))).toBeVisible();
   });
 
   test('renders all expected social buttons', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
-    const links = page.locator('a.button');
-    const count = await links.count();
-    // We expect: 10 social + 2 custom = 12 buttons
-    expect(count).toBeGreaterThanOrEqual(12);
+    await page.goto('/', { waitUntil: 'load' });
+    const hrefs = await page
+      .locator('a.button')
+      .evaluateAll(links => links.map(link => link.getAttribute('href')));
+    // 10 social buttons plus the 2 custom buttons, in BUTTON_ORDER order.
+    expect(hrefs).toEqual([
+      'https://l.technotim.com/subscribe',
+      'https://l.technotim.com/twitch',
+      'https://l.technotim.com/twitter',
+      'https://l.technotim.com/github',
+      'https://www.instagram.com/techno.tim',
+      'https://l.technotim.com/linkedin',
+      'https://l.technotim.com/discord',
+      'https://l.technotim.com/facebook',
+      'https://l.technotim.com/tiktok',
+      'https://l.technotim.com/patreon',
+      'https://l.technotim.com/gear',
+      'https://l.technotim.com/docs',
+    ]);
   });
 
   test('custom buttons render with correct text', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await page.goto('/', { waitUntil: 'load' });
     await expect(page.getByText('Documentation')).toBeVisible();
     await expect(page.getByText('Recommended Gear')).toBeVisible();
   });
@@ -103,7 +117,7 @@ test.describe('Full featured compose example', () => {
     page,
   }) => {
     await page.setViewportSize({ width: 320, height: 900 });
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await page.goto('/', { waitUntil: 'load' });
 
     const pageWidth = await page.evaluate(
       () => document.documentElement.clientWidth,
@@ -132,36 +146,36 @@ test.describe('Full featured compose example', () => {
   });
 
   test('avatar image renders with correct alt text', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await page.goto('/', { waitUntil: 'load' });
     const avatar = page.locator('img').first();
     await expect(avatar).toHaveAttribute('alt', ENV.AVATAR_ALT!);
   });
 
   test('footer shows copyright text', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await page.goto('/', { waitUntil: 'load' });
     await expect(page.getByText('Techno Tim \u00a9 2022')).toBeVisible();
   });
 
   test('html lang is set to configured LANG', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await page.goto('/', { waitUntil: 'load' });
     const lang = await page.locator('html').getAttribute('lang');
     expect(lang).toBe('en');
   });
 
   test('html class is set to dark theme', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await page.goto('/', { waitUntil: 'load' });
     const cls = await page.locator('html').getAttribute('class');
     expect(cls).toBe('dark');
   });
 
   test('meta description is present', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await page.goto('/', { waitUntil: 'load' });
     const metaDesc = page.locator('meta[name="description"]');
     await expect(metaDesc).toHaveAttribute('content', ENV.META_DESCRIPTION!);
   });
 
   test('meta keywords are present', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await page.goto('/', { waitUntil: 'load' });
     const metaKw = page.locator('meta[name="keywords"]');
     await expect(metaKw).toHaveAttribute('content', ENV.META_KEYWORDS!);
     // Verify no duplicate keywords meta tag
@@ -169,7 +183,7 @@ test.describe('Full featured compose example', () => {
   });
 
   test('favicon link is present', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await page.goto('/', { waitUntil: 'load' });
     const favicon = page.locator('link[rel="icon"]');
     await expect(favicon).toHaveAttribute('href', ENV.FAVICON_URL!);
   });
