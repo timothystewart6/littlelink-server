@@ -9,24 +9,24 @@ import { test, expect } from '@playwright/test';
 
 test.describe('Minimal env (no variables set)', () => {
   test('page does not contain "undefined" text', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await page.goto('/', { waitUntil: 'load' });
     const body = await page.locator('body').innerText();
     expect(body).not.toContain('undefined');
   });
 
   test('page defaults to My Site title', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await page.goto('/', { waitUntil: 'load' });
     await expect(page).toHaveTitle('My Site');
   });
 
   test('no h1 is rendered when NAME is not set', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await page.goto('/', { waitUntil: 'load' });
     const h1 = page.locator('h1');
     await expect(h1).toHaveCount(0);
   });
 
   test('html class defaults to light', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await page.goto('/', { waitUntil: 'load' });
     const cls = await page.locator('html').getAttribute('class');
     expect(cls).toBe('light');
   });
@@ -34,7 +34,7 @@ test.describe('Minimal env (no variables set)', () => {
   test('no buttons render when no social env vars are set', async ({
     page,
   }) => {
-    await page.goto('/', { waitUntil: 'networkidle' });
+    await page.goto('/', { waitUntil: 'load' });
     const buttons = page.locator('a.button');
     await expect(buttons).toHaveCount(0);
   });

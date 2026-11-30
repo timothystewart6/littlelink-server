@@ -5,9 +5,9 @@ import Button from '../../../components/Button/Button';
 import { render } from '@testing-library/react';
 
 describe('<Sort />', () => {
-  test('renders without exploding', () => {
+  test('renders nothing without children', () => {
     const { container } = render(<Sort />);
-    expect(container).toBeTruthy();
+    expect(container.querySelectorAll('a')).toHaveLength(0);
   });
 
   test('Sorts Buttons by order', () => {
