@@ -1152,10 +1152,10 @@
   dependencies:
     "@tybys/wasm-util" "^0.10.3"
 
-"@next/env@16.5.1":
-  version "16.5.1"
-  resolved "https://registry.yarnpkg.com/@next/env/-/env-16.5.1.tgz#9edf7ecbe6b48cd83c5601c5c7b09f45a00b4955"
-  integrity sha512-D1m3eyvnEKz7i2HtYrcghprEvR5WGLI1AfVaWRmJzdWy2glqibp9r03UGhdqyR5XVKmLVvn7eABIvDDe622CgA==
+"@next/env@16.5.2":
+  version "16.5.2"
+  resolved "https://registry.yarnpkg.com/@next/env/-/env-16.5.2.tgz#a3b324b8743bd0a5981b99e73e59d74cf8d76b04"
+  integrity sha512-Di6JBuWuRgtuQhgECewctcqCKEu3YaPm1zXvLP62ngUPmBYRWYk9zju430k9GHcNmy9PMiWxDfUVvw33ciH42A==
 
 "@next/eslint-plugin-next@16.5.1":
   version "16.5.1"
@@ -1237,45 +1237,45 @@
     "@next/safe-image-optimization-win32-arm64-msvc" "0.0.5"
     "@next/safe-image-optimization-win32-x64-msvc" "0.0.5"
 
-"@next/swc-darwin-arm64@16.5.1":
-  version "16.5.1"
-  resolved "https://registry.yarnpkg.com/@next/swc-darwin-arm64/-/swc-darwin-arm64-16.5.1.tgz#bafb0d7f0f90f5a18663d637333967670a8d5fd3"
-  integrity sha512-6FqbasT2/e2spNL/4aBe9OkeKTry6CMqHQ6IFpOLNP6tZCxYoppAIQpXaKb2z35to+JotXh312OG6RGtp0KWXw==
+"@next/swc-darwin-arm64@16.5.2":
+  version "16.5.2"
+  resolved "https://registry.yarnpkg.com/@next/swc-darwin-arm64/-/swc-darwin-arm64-16.5.2.tgz#66a093668e3b80551da608bb3d2967df057065cf"
+  integrity sha512-tDlQYnmmVv6Jh9H05HfH1jzBf/cHSRUtUAgEo0v0XJzoZST/F17xqNBLGKrBvFRgA6t+9twoUNd/kgeSaQeFBg==
 
-"@next/swc-darwin-x64@16.5.1":
-  version "16.5.1"
-  resolved "https://registry.yarnpkg.com/@next/swc-darwin-x64/-/swc-darwin-x64-16.5.1.tgz#73deee4f988267da041aaff6251a6286c3909b7e"
-  integrity sha512-Oo4Opvz+vVZEtIa8aMd8VngQswuCv+9T/erwkWQk503qTTv+x0e7X+JOF7/JeQRLiDM8W/MlWlKkr0BcsN9Y1Q==
+"@next/swc-darwin-x64@16.5.2":
+  version "16.5.2"
+  resolved "https://registry.yarnpkg.com/@next/swc-darwin-x64/-/swc-darwin-x64-16.5.2.tgz#5bc9cccda09947648446102154a5024ae091c9a2"
+  integrity sha512-sVVJuo9MQJM/GXIJHzUQqtUFzN/7SdK06X1Yexl60EngA1LMPeu+A8JanqtwbwoFVn3Q9tXTiFzQtMdzhgB9OQ==
 
-"@next/swc-linux-arm64-gnu@16.5.1":
-  version "16.5.1"
-  resolved "https://registry.yarnpkg.com/@next/swc-linux-arm64-gnu/-/swc-linux-arm64-gnu-16.5.1.tgz#72d622cd65a329503307d4cc9092f76ce517c26c"
-  integrity sha512-HwPS+z+G1hHtme6dZoFRGRc6ftYWKUE0vTUKw4UOAB3eZwQ7xDG07nqpe9r77CC3VCCE44/D6zKT+EUS5/M9VA==
+"@next/swc-linux-arm64-gnu@16.5.2":
+  version "16.5.2"
+  resolved "https://registry.yarnpkg.com/@next/swc-linux-arm64-gnu/-/swc-linux-arm64-gnu-16.5.2.tgz#b4aad6d901e51090960ae088939782449436d10d"
+  integrity sha512-EiVlglcLpZPTWiZI2ly12mNAgEQYzg4JGFTcW6kgDwfVIOksgwCYcNVBjyf3YOJqYy4CAfOGhCocpJBPn8VYTg==
 
-"@next/swc-linux-arm64-musl@16.5.1":
-  version "16.5.1"
-  resolved "https://registry.yarnpkg.com/@next/swc-linux-arm64-musl/-/swc-linux-arm64-musl-16.5.1.tgz#042080d89370e343ee6bb56d3ff22842e9de168e"
-  integrity sha512-EUDi0kB0vikVzg7u9ptYnhcNIn5k3EkmsAr1VB5TTLoXNoKukzPClFQpZo+l6sSUj1PYUFbeq98mci46LC94tQ==
+"@next/swc-linux-arm64-musl@16.5.2":
+  version "16.5.2"
+  resolved "https://registry.yarnpkg.com/@next/swc-linux-arm64-musl/-/swc-linux-arm64-musl-16.5.2.tgz#3847820286ba2db6cf08d9604d82229f09d6c370"
+  integrity sha512-43ewZ5oYhKAoDmuW/oz2rO9a9kmmY+qurNiysLai4v28kJZq+pMT9b7guk3Iac8LSiM91IrHC6L0dmEqcMoHjQ==
 
-"@next/swc-linux-x64-gnu@16.5.1":
-  version "16.5.1"
-  resolved "https://registry.yarnpkg.com/@next/swc-linux-x64-gnu/-/swc-linux-x64-gnu-16.5.1.tgz#ffbda94b6d9b5d5713128c6d1484053bd48bc9b6"
-  integrity sha512-YmxdXdsqOhG78kaoU4XWi5nIurt3QMEr4W1lK/e3NSnDVkfN8V7HZezk61omXtB1D4nxrfVv9l39Zd2L+kkzXQ==
+"@next/swc-linux-x64-gnu@16.5.2":
+  version "16.5.2"
+  resolved "https://registry.yarnpkg.com/@next/swc-linux-x64-gnu/-/swc-linux-x64-gnu-16.5.2.tgz#84508232b2291890b7debe3c6984c5110b70e48a"
+  integrity sha512-vT0YsV7Q6Jlo5f3ChUAaYsAJQXQu5rxvIFktzmu9lxsnYKODGUT2PYW+LQrIn6MuDG6GF5JqeR71PainF0VmSg==
 
-"@next/swc-linux-x64-musl@16.5.1":
-  version "16.5.1"
-  resolved "https://registry.yarnpkg.com/@next/swc-linux-x64-musl/-/swc-linux-x64-musl-16.5.1.tgz#a29ee46b87f8f3b308f0326f07224c8ba03af38c"
-  integrity sha512-2d8Sa5sZDOBtsPFZs4PonzFU6Od5uVLWofba7ZbUVVIBk6mDnimAtyYoU8RK9JfgUJYolBRJWRaAL7lmATh8xA==
+"@next/swc-linux-x64-musl@16.5.2":
+  version "16.5.2"
+  resolved "https://registry.yarnpkg.com/@next/swc-linux-x64-musl/-/swc-linux-x64-musl-16.5.2.tgz#b565cfbb0dbe170cc10b55021a6c92b06915202b"
+  integrity sha512-YFJUq27gJmRiuQ92UQU3zsvoQ3iLq5N7jnsqzaQc0W3L7xjI3nosEhtoOD7ln6bTNOy7varNIFNBLjK2rTcCrg==
 
-"@next/swc-win32-arm64-msvc@16.5.1":
-  version "16.5.1"
-  resolved "https://registry.yarnpkg.com/@next/swc-win32-arm64-msvc/-/swc-win32-arm64-msvc-16.5.1.tgz#44fae0691fcf26c3cd9f3365cb5ffef08c972d1a"
-  integrity sha512-e1WqZja1QchFf4U25ltA8gSWzhkd7TVRHfd3K4QMTo9iOG0zWKI5Pz/2dp+ENabh5JtE+uv7XQNfWu9AenDXTw==
+"@next/swc-win32-arm64-msvc@16.5.2":
+  version "16.5.2"
+  resolved "https://registry.yarnpkg.com/@next/swc-win32-arm64-msvc/-/swc-win32-arm64-msvc-16.5.2.tgz#a898824546028a48b713056acae1e5858ebaf7a9"
+  integrity sha512-BJEO7Vx1mmXCEHy65qMDx2/WUoNMyPPmLCcbpHf2XHSplUcS95YgjsbbSgVfE8Xh/ZbF9g1kX8MChFMBEnzI/A==
 
-"@next/swc-win32-x64-msvc@16.5.1":
-  version "16.5.1"
-  resolved "https://registry.yarnpkg.com/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-16.5.1.tgz#4d9b6e08c3499f9b253f9693efa7ebfde7cd1cbb"
-  integrity sha512-xWyqkDtS21d3PyKdQSHb6EqLAeCePWSADum3rbkEuYsY/ZYoJtS0dJ+qLum4Z8CAMrGRUvDKru+/+5LOH8BC+A==
+"@next/swc-win32-x64-msvc@16.5.2":
+  version "16.5.2"
+  resolved "https://registry.yarnpkg.com/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-16.5.2.tgz#d14b8d4bc9f2d55b7f9e86efc3e79076220240e5"
+  integrity sha512-2iGciBX7tkc7DxJ4VsqDVt7QcmY4F7fUc7Rtgx8IhPpWEF6ghnxUjQdNqZ1TyHnKdHmrzW3b81LSlijwzPtfmA==
 
 "@nodelib/fs.scandir@2.1.5":
   version "2.1.5"
@@ -5286,12 +5286,12 @@ negotiator@~0.6.4:
   resolved "https://registry.yarnpkg.com/negotiator/-/negotiator-0.6.4.tgz#777948e2452651c570b712dd01c23e262713fff7"
   integrity sha512-myRT3DiWPHqho5PrJaIRyaMv2kgYf0mUVgBNOYMuCH5Ki1yEiQaf/ZJuQ62nvpc44wL5WDbTX7yGJi1Neevw8w==
 
-next@16.5.1:
-  version "16.5.1"
-  resolved "https://registry.yarnpkg.com/next/-/next-16.5.1.tgz#1ce90ace5f187fd015704ba788b0a0a71edc7945"
-  integrity sha512-xGxfPz9+YECp/Cc9ayKaIYvAJ9QvsHIcI3EI2dffX0f4XRN6JJTOGuys7zZVvQPfYCC5turaww9qfpUjrhGCHw==
+next@16.5.2:
+  version "16.5.2"
+  resolved "https://registry.yarnpkg.com/next/-/next-16.5.2.tgz#72603d8241a271361280f10996499fc46e2c067d"
+  integrity sha512-FyzA37Qy2PyYXfu8otcZVJc/qnKlzfruypVegdfeSUmA34QQOQHDZ1iYcKLlLMOCDa7i72FE9M3FfhyZblYuYw==
   dependencies:
-    "@next/env" "16.5.1"
+    "@next/env" "16.5.2"
     "@next/safe-image-optimization" "0.0.5"
     "@swc/helpers" "0.5.24"
     baseline-browser-mapping "^2.9.19"
@@ -5299,14 +5299,14 @@ next@16.5.1:
     postcss "8.5.23"
     styled-jsx "5.1.6"
   optionalDependencies:
-    "@next/swc-darwin-arm64" "16.5.1"
-    "@next/swc-darwin-x64" "16.5.1"
-    "@next/swc-linux-arm64-gnu" "16.5.1"
-    "@next/swc-linux-arm64-musl" "16.5.1"
-    "@next/swc-linux-x64-gnu" "16.5.1"
-    "@next/swc-linux-x64-musl" "16.5.1"
-    "@next/swc-win32-arm64-msvc" "16.5.1"
-    "@next/swc-win32-x64-msvc" "16.5.1"
+    "@next/swc-darwin-arm64" "16.5.2"
+    "@next/swc-darwin-x64" "16.5.2"
+    "@next/swc-linux-arm64-gnu" "16.5.2"
+    "@next/swc-linux-arm64-musl" "16.5.2"
+    "@next/swc-linux-x64-gnu" "16.5.2"
+    "@next/swc-linux-x64-musl" "16.5.2"
+    "@next/swc-win32-arm64-msvc" "16.5.2"
+    "@next/swc-win32-x64-msvc" "16.5.2"
     sharp "^0.35.6"
 
 node-addon-api@^7.0.0:
