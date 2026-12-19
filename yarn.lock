@@ -1157,10 +1157,10 @@
   resolved "https://registry.yarnpkg.com/@next/env/-/env-16.5.1.tgz#9edf7ecbe6b48cd83c5601c5c7b09f45a00b4955"
   integrity sha512-D1m3eyvnEKz7i2HtYrcghprEvR5WGLI1AfVaWRmJzdWy2glqibp9r03UGhdqyR5XVKmLVvn7eABIvDDe622CgA==
 
-"@next/eslint-plugin-next@16.5.1":
-  version "16.5.1"
-  resolved "https://registry.yarnpkg.com/@next/eslint-plugin-next/-/eslint-plugin-next-16.5.1.tgz#63e722e85c71be0f38e69a08ef6c698e3d2138b6"
-  integrity sha512-3OZEjHBzhqx7EdtYsF0H+u4uDoebQoCsZvnMudKtLV03CYk8dCf2RO+JrvneQHjjlSckQT8QAY7dDE9JRraqrg==
+"@next/eslint-plugin-next@16.5.2":
+  version "16.5.2"
+  resolved "https://registry.yarnpkg.com/@next/eslint-plugin-next/-/eslint-plugin-next-16.5.2.tgz#7ff04e566df4b252142e022718da442458b615cc"
+  integrity sha512-YrZUYplFT3QX2YA8nxIPQcsCGnnv15e2oYXn/Mh3hJyf8Ausd/PlZem3DgmAIO/+POBfYhJGCzSmoLjtUDxFYg==
   dependencies:
     "@eslint-community/eslint-utils" "4.9.1"
     fast-glob "3.3.1"
@@ -3011,12 +3011,12 @@ escape-string-regexp@^4.0.0:
   resolved "https://registry.yarnpkg.com/escape-string-regexp/-/escape-string-regexp-4.0.0.tgz#14ba83a5d373e3d311e5afca29cf5bfad965bf34"
   integrity sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==
 
-eslint-config-next@16.5.1:
-  version "16.5.1"
-  resolved "https://registry.yarnpkg.com/eslint-config-next/-/eslint-config-next-16.5.1.tgz#3c975e7500c364b1d8b2f8f4559e40434111ec16"
-  integrity sha512-FaF8p6DX2js9Ividy+lba/T4BtCiqOnNrpgEM8/3KvYN8+D/8uR+3TExNRBGXdV/BsSnyGkMVDqGDZhObCbJmg==
+eslint-config-next@16.5.2:
+  version "16.5.2"
+  resolved "https://registry.yarnpkg.com/eslint-config-next/-/eslint-config-next-16.5.2.tgz#4a288a968b524e2fceb4aa607cf4bedf8b27e715"
+  integrity sha512-GoyBomtzBBXlVLt4NKkyWgJJlI6gBAqb02DgOjc8+TWIIJRJnBtlPHayKrf7c8U6R+/qQGM/UrcwYXchYilAxw==
   dependencies:
-    "@next/eslint-plugin-next" "16.5.1"
+    "@next/eslint-plugin-next" "16.5.2"
     eslint-import-resolver-node "^0.3.6"
     eslint-import-resolver-typescript "^3.5.2"
     eslint-plugin-import "^2.32.0"
