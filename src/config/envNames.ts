@@ -94,6 +94,7 @@ export const ENV_NAMES = Object.freeze([
   'MIXCLOUD',
   'MYANIMELIST',
   'NAME',
+  'NANO',
   'NEOCITIES',
   'OG_DESCRIPTION',
   'OG_IMAGE',

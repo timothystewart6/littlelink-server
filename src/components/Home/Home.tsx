@@ -1085,6 +1085,15 @@ function Home({ config }: HomeProps) {
                   order={buttonOrder('GEOCACHING')}
                 />
               )}
+              {config.NANO && (
+                <Button
+                  name="nano"
+                  href={config.NANO}
+                  displayName="Nano"
+                  logo="/icons/nano.svg"
+                  order={buttonOrder('NANO')}
+                />
+              )}
               {config.NEOCITIES && (
                 <Button
                   name="neocities"
