@@ -751,6 +751,12 @@ button {
   background-color: #ffff;
 }
 
+/* Nano */
+.button.button-nano {
+  color: #fff;
+  background-color: #209ce9;
+}
+
 /* Neocities */
 .button.button-neocities {
   color: #ffff;

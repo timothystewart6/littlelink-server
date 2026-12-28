@@ -94,6 +94,7 @@ services:
       - MIXCLOUD=https://www.mixcloud.com/
       - MYANIMELIST=https://myanimelist.net/
       - NAME=TechnoTim
+      - NANO=
       - NEOCITIES=https://neocities.org/
       - OG_DESCRIPTION=Techno Tim Link page (OG)
       - OG_IMAGE=https://pbs.twimg.com/profile_images/1286144221217316864/qIAsKOpB_400x400.jpg

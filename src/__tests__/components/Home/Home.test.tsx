@@ -19,6 +19,18 @@ describe('<Home />', () => {
     expect(link?.textContent).toContain('Ko-fi');
   });
 
+  test('renders a Nano button for NANO', () => {
+    const config = {
+      NANO: 'nano:nano_1111111111111111111111111111111111111111111111111111hifc8npp',
+    } as RuntimeConfig;
+
+    const { container } = render(<Home config={config} />);
+    const link = container.querySelector('a.button-nano');
+
+    expect(link?.getAttribute('href')).toBe(config.NANO);
+    expect(link?.textContent).toContain('Nano');
+  });
+
   test('BUTTON_ORDER positions custom buttons alongside built-in buttons', () => {
     const config = {
       BUTTON_ORDER: 'JOIN,YOUTUBE,SUPPORT',
